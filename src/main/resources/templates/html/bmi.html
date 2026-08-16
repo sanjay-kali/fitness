@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BMI Calculator</title>
+
+<link rel="stylesheet" th:href="@{/css/BMI.css}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <i class="fa-solid fa-weight-scale"></i>
+
+        <h1 align="center">BMI Calculator</h1>
+
+        <p>Enter your height and weight</p>
+		
+		<form th:action="@{/saveBMI}" th:object="${userBMI}" method="post">
+			
+			<input type="text"  th:field="*{height}" id="height" placeholder="Height (cm)"required>
+
+		    <input type="text"  th:field="*{weight}" id="weight" placeholder="Weight (kg)" required>
+			
+			<input type="text"  th:field="*{bmi}" id="bmiinput" placeholder="bmi" required>
+
+		    <button type="button" class="save-btn" id="calculateBMI">
+		        Calculate BMI
+		    </button>
+
+			<button type="submit">save BMI</button>
+		 </form>
+
+        <div class="result"  id="resultBox">
+
+            <h2 id="bmiresult"></h2>
+            <h2>Your BMI </h2>
+
+            <div class="info-box">
+                <h3>Health Status</h3>
+                <p id="status">-</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Healthy BMI Range</h3>
+                <p>18.5-24.9</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Ideal Weight</h3>
+                <p id="idealWeight">-</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Health Tips</h3>
+                <p id="tips">-</p>
+            </div>
+
+        </div>
+
+        <a href="dashboard">
+
+            <button class="back">
+
+                ← Back to Dashboard
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/BMI.js}"></script>
+
+</body>
+
+</html>

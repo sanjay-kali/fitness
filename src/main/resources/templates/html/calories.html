@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calories Calculator</title>
+
+<link rel="stylesheet" th:href="@{/css/calories.css}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<i class="fa-solid fa-fire icon"></i>
+
+<h1 align="center">Calories Calculator</h1>
+
+<p>Calculate your daily calorie requirement</p>
+
+<form th:action="@{/savecalories}"  th:object="${usercal}"  method="post">
+
+<input  type="number"  th:field="*{age}"  id="age"  placeholder="Age" required>
+
+<input  type="number"  th:field="*{height}"  id="height"  placeholder="Height (cm)" required>
+
+<input  type="number"  th:field="*{weight}"  id="weight"  placeholder="Weight (kg)" required>
+
+<select  th:field="*{gender}"  id="gender">
+	
+<option value="">Select Gender</option>
+
+<option value="male">Male</option>
+
+<option value="female">Female</option>
+
+</select>
+
+<select  th:field="*{activity}"  id="activity">
+
+<option value="">Activity Level</option>
+
+<option value="1.2">Sedentary</option>
+
+<option value="1.375">Lightly Active</option>
+
+<option value="1.55">Moderately Active</option>
+
+<option value="1.725">Very Active</option>
+
+<option value="1.9">Extra Active</option>
+
+</select>
+
+<input type="text"  th:field="*{calories}"  id="caloriesResult"  placeholder="Calories" readonly>
+
+    <button type="button" id="calculatecal"  class="save-btn">
+        Calculate Calories
+    </button>
+	
+	<button type="submit"  id="calculatecal"> save Calories</button>
+</form>
+
+<div class="result" id="resultBox">
+
+<h1 id="calories">0 kcal</h1>
+<h2>Daily Calories</h2>
+
+<div class="info-box">
+<h3>Weight Loss</h3>
+<p id="loss">-</p>
+</div>
+
+<div class="info-box">
+<h3>Maintain Weight</h3>
+<p id="maintain">-</p>
+</div>
+
+<div class="info-box">
+<h3>Weight Gain</h3>
+<p id="gain">-</p>
+</div>
+
+<div class="info-box">
+<h3>Health Tip</h3>
+<p id="tip">-</p>
+</div>
+
+</div>
+
+<a href="dashboard">
+
+<button class="back">
+
+← Back to Dashboard
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+<script th:src="@{/js/calories.js}"></script>
+
+</body>
+
+</html>

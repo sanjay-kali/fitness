@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fitness Tracker Dashboard</title>
+
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-dumbbell"></i>
+        <h2>Fitness</h2>
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </li>
+
+        <li>
+			<a th:href="@{/steps}"  class="menu-link">
+            <i class="fa-solid fa-person-walking"></i>
+            <span>Step Counter</span>
+		    </a>
+        </li>
+
+        <li>
+            <a th:href="@{/bmi}"  class="menu-link">
+            <i class="fa-solid fa-weight-scale"></i>
+            <span>BMI</span>
+        </a>
+        </li>
+
+        <li>
+            <a th:href="@{/water}"  class="menu-link">
+            <i class="fa-solid fa-glass-water"></i>
+            <span>Water</span>
+        </a>
+        </li>
+
+        <li>
+            <a th:href="@{/calories}"  class="menu-link">
+            <i class="fa-solid fa-fire"></i>
+            <span>Calories</span>
+        </a>
+        </li>
+
+        <li>
+            <a th:href="@{/workouts}"  class="menu-link">
+            <i class="fa-solid fa-dumbbell"></i>
+            <span>Workout</span>
+        </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+    <!-- Top -->
+
+    <header>
+
+        <h1>Dashboard</h1>
+
+        <div class="user">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span>Welcome you</span>
+
+        </div>
+
+    </header>
+
+<!-- ===== Summary Cards ===== -->
+
+<div class="progress-report">
+
+    <h2>Progress Report</h2>
+
+    <div class="progress-grid">
+
+        <div class="progress-card">
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>Steps</h3>
+            <p th:text="${progress.steps}">0</p>
+        </div>
+
+        <div class="progress-card">
+            <i class="fa-solid fa-droplet"></i>
+            <h3>Water</h3>
+            <p th:text="${progress.water}">0</p>
+        </div>
+
+        <div class="progress-card">
+            <i class="fa-solid fa-weight-scale"></i>
+            <h3>BMI</h3>
+            <p th:text="${progress.bmi}"> </p>
+        </div>
+
+        <div class="progress-card">
+            <i class="fa-solid fa-fire"></i>
+            <h3>Calories</h3>
+            <p th:text="${progress.calories}">0</p>
+        </div>
+
+        <div class="progress-card">
+            <i class="fa-solid fa-dumbbell"></i>
+            <h3>Workouts</h3>
+            <p th:text="${progress.workouts}">0</p>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+<script th:src="@{/js/dashboard.js}"></script>
+
+</body>
+
+</html>

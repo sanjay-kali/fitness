@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Step Counter</title>
+
+    <link rel="stylesheet" th:href="@{/css/steps.css}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Step Counter</h1>
+
+            <p>Count your steps using your phone's motion sensor</p>
+
+            <div class="step-box">
+
+                <h2 id="stepCount">0</h2>
+
+                <p>Steps</p>
+
+            </div>
+
+            <button id="startBtn">
+                Start Step Counter
+            </button>
+
+            <button id="stopBtn">
+                Stop
+            </button>
+
+            <button id="saveBtn">
+                Save Steps
+            </button>
+
+            <a href="/dashboard">
+                <button class="back-btn">
+                    ← Back to Dashboard
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+    <script th:src="@{/js/steps.js}"></script>
+
+</body>
+
+</html>

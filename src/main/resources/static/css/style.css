@@ -1,0 +1,643 @@
+/* ==========================================
+   FITNESS TRACKER WEBSITE
+   STYLE.CSS
+   PART - 1
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d1117;
+    color:#fff;
+}
+
+/*==========================
+NAVBAR
+==========================*/
+
+header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#161b22;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+.logo{
+    color:#00d4ff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00d4ff;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.login{
+    padding:10px 25px;
+    border:none;
+    background:#00d4ff;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.login:hover{
+    background:#0099cc;
+}
+
+.register{
+    padding:10px 25px;
+    border:2px solid #00d4ff;
+    background:transparent;
+    color:#00d4ff;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.register:hover{
+    background:#00d4ff;
+    color:white;
+}
+
+/*==========================
+HERO SECTION
+==========================*/
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 30px;
+    background:linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+    color:#00d4ff;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:35px;
+    color:#ddd;
+    margin-bottom:40px;
+}
+
+#startBtn{
+    padding:18px 45px;
+    border:none;
+    border-radius:40px;
+    background:#00d4ff;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+#startBtn:hover{
+    transform:translateY(-6px);
+    background:#0099cc;
+    box-shadow:0 15px 35px rgba(0,212,255,.4);
+}
+
+/*==========================
+SECTION TITLE
+==========================*/
+
+section{
+    padding:90px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+    color:#00d4ff;
+}
+
+/*==========================
+FEATURES
+==========================*/
+
+.feature-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:#161b22;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    transition:.4s;
+    border:1px solid #222;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,212,255,.25);
+}
+
+.card i{
+    font-size:60px;
+    color:#00d4ff;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#ccc;
+    line-height:28px;
+    font-size:17px;
+}
+/*=========================================
+        PART 2
+        STATS + ABOUT + CONTACT
+==========================================*/
+
+/*==========================
+STATISTICS
+==========================*/
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    background:#111827;
+    padding:80px 8%;
+}
+
+.box{
+    background:#161b22;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+    border:1px solid #222;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,212,255,0.25);
+}
+
+.box h2{
+    font-size:45px;
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.box p{
+    color:#cccccc;
+    font-size:18px;
+}
+
+/*==========================
+ABOUT
+==========================*/
+
+#about{
+    background:#0d1117;
+    text-align:center;
+}
+
+#about h2{
+    color:#00d4ff;
+    margin-bottom:30px;
+}
+
+#about p{
+    max-width:900px;
+    margin:auto;
+    font-size:20px;
+    line-height:36px;
+    color:#dddddd;
+}
+
+/*==========================
+CONTACT
+==========================*/
+
+#contact{
+    background:#111827;
+}
+
+#contact h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+#contact form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+#contact input,
+#contact textarea{
+
+    width:100%;
+    padding:18px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:12px;
+    background:#1f2937;
+    color:white;
+    font-size:17px;
+    outline:none;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder{
+    color:#bbbbbb;
+}
+
+#contact textarea{
+    resize:none;
+}
+
+#contact button{
+
+    width:220px;
+    margin:auto;
+    padding:16px;
+    border:none;
+    border-radius:30px;
+    background:#00d4ff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+#contact button:hover{
+
+    background:#0099cc;
+    transform:scale(1.05);
+}
+/*=========================================
+        PART 3
+ FOOTER + RESPONSIVE + ANIMATIONS
+==========================================*/
+
+/*==========================
+FOOTER
+==========================*/
+
+footer{
+    background:#161b22;
+    text-align:center;
+    padding:40px 20px;
+    border-top:1px solid #222;
+}
+
+footer h3{
+    color:#00d4ff;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#cccccc;
+    font-size:17px;
+    line-height:28px;
+}
+
+/*==========================
+SCROLLBAR
+==========================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0d1117;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00d4ff;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0099cc;
+}
+
+/*==========================
+SMOOTH HOVER EFFECT
+==========================*/
+
+button{
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.card,
+.box{
+    transition:0.4s ease;
+}
+
+/*==========================
+FADE ANIMATION
+==========================*/
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.hero-content,
+.card,
+.box,
+#about,
+#contact,
+footer{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/*==========================
+RESPONSIVE DESIGN
+==========================*/
+
+@media(max-width:992px){
+
+header{
+
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+    line-height:32px;
+
+}
+
+.buttons{
+
+    margin-top:10px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+    position:relative;
+
+}
+
+.hero{
+
+    padding:60px 20px;
+    height:auto;
+    min-height:100vh;
+
+}
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+#startBtn{
+
+    padding:15px 35px;
+    font-size:18px;
+
+}
+
+section{
+
+    padding:70px 20px;
+
+}
+
+section h2{
+
+    font-size:34px;
+
+}
+
+.card{
+
+    padding:30px;
+
+}
+
+.card i{
+
+    font-size:50px;
+
+}
+
+.box h2{
+
+    font-size:36px;
+
+}
+
+.box p{
+
+    font-size:16px;
+
+}
+
+#about p{
+
+    font-size:18px;
+    line-height:30px;
+
+}
+
+#contact button{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.logo{
+
+    font-size:22px;
+
+}
+
+nav{
+
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+
+}
+
+nav a{
+
+    font-size:17px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+    width:100%;
+
+}
+
+.login,
+.register{
+
+    width:100%;
+
+}
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+    line-height:28px;
+
+}
+
+.card h3{
+
+    font-size:24px;
+
+}
+
+.card p{
+
+    font-size:15px;
+
+}
+
+.box h2{
+
+    font-size:30px;
+
+}
+
+footer h3{
+
+    font-size:24px;
+
+}
+
+footer p{
+
+    font-size:15px;
+
+}
+
+}
+
+/*==========================
+END OF FILE
+==========================*/

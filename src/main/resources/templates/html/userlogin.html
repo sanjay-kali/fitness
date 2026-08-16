@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Login</title>
+
+<link rel="stylesheet" th:href="@{/css/userlogin.css}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="login-box">
+
+        <i class="fa-solid fa-dumbbell logo"></i>
+
+        <h1>Fitness Tracker</h1>
+
+        <p>User Login</p>
+
+        <form th:action="@{/login}" th:object="${userlogin}" method="post">
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input  type="text"  th:field="*{Name}"  id="name"  placeholder="Full Name"  required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-id-card"></i>
+
+                <input  type="text"  th:field="*{userid}"  id="userid"  placeholder="User ID"  required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input  type="password"  th:field="*{password}"  id="pasword"  placeholder="Password"  required>
+
+                <i class="fa-solid fa-eye eye" id="togglePassword"></i>
+
+            </div>
+            <a href="@{/dashboard}">
+            <button type="submit" class="login-btn" id="login">
+
+                Login
+
+            </button>
+			</a>
+			
+        </form>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/userlogin.js}"></script>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Workout Planner</title>
+
+<link rel="stylesheet" th:href="@{/css/workouts.css}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<i class="fa-solid fa-dumbbell icon"></i>
+
+<h1>Workout Planner</h1>
+
+<p>Select your workout level and complete today's exercises.</p>
+
+<form th:action="@{/saveWorkout}"  th:object="${userwork}"  method="post">
+	
+<!-- Workout Level -->
+
+<div class="level">
+
+<h2>Choose Your Level</h2>
+
+<select  th:field="*{yourlevel}" id="level">
+
+<option value="">Select Level</option>
+
+<option value="beginner">Beginner</option>
+
+<option value="intermediate">Intermediate</option>
+
+<option value="advanced">Advanced</option>
+
+</select>
+
+</div>
+
+<!-- Exercise List -->
+<input type="hidden"  th:field="*{exerciseList}" id="exerciseListHidden">
+<div class="workout-list">
+
+<h2>Today's Exercises</h2>
+
+<ul id="exerciseList">
+	
+<li>
+<input type="checkbox"  class="exercise">
+<span>Jumping Jacks</span>
+</li>
+
+<li>
+<input type="checkbox"  class="exercise">
+<span>Push-ups</span>
+</li>
+
+<li>
+<input type="checkbox"  class="exercise">
+<span>Squats</span>
+</li>
+
+<li>
+<input type="checkbox"  class="exercise">
+<span>Plank</span>
+</li>
+
+<li>
+<input type="checkbox"  class="exercise">
+<span>Stretching</span>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Progress -->
+
+<div class="progress-section">
+
+<h2>Workout Progress</h2>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<p id="progressText">0% Completed</p>
+
+<input type="hidden"  th:field="*{percentage}"  id="percentageHidden">
+</div>
+
+<!-- Calories -->
+
+<div class="info-box">
+<!--visibile-->
+<h3>🔥 Estimated Calories Burned</h3>
+
+<p id="calories">0 kcal</p>
+
+<input type="hidden"  th:field="*{calories}"  id="caloriesHidden">
+</div>
+
+<!-- Timer -->
+
+<div class="timer-box">
+	
+<h2>Exercise Timer</h2>
+
+<h1 id="timer">
+
+00 : 00 : 00
+
+</h1>
+
+<input  type="hidden" th:field="*{timer}"  id="timerHidden">
+
+<div class="timer-buttons">
+
+<button type="button" id="startBtn">
+
+Start
+
+</button>
+
+<button type="button" id="pauseBtn">
+
+Pause
+
+</button>
+
+<button type="button" id="resetBtn">
+
+Reset
+
+</button>
+
+</div>
+
+</div>
+
+<button type="submit">save Workouts</button>
+
+</form>
+
+<!-- Congratulations -->
+
+<div id="messageBox" class="message">
+
+🏆 Congratulations!
+
+<br><br>
+
+You completed today's workout.
+
+<br><br>
+
+Keep it up 💪
+
+</div>
+
+<!-- Back Button -->
+
+<a href="dashboard">
+
+<button class="back">
+
+← Back to Dashboard
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+<script th:src="@{/js/workouts.js}"></script>
+
+</body>
+
+</html>

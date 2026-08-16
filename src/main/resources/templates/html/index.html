@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-dumbbell"></i>
+        Fitness Tracker
+    </div>
+
+    <nav>
+
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+		
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Track Your Fitness Journey</h1>
+
+        <p>
+            Build healthy habits, monitor your workouts,
+            calculate BMI, track water intake,
+            calories and much more.
+        </p>
+        
+        <a th:href="@{/userlogin}">
+        <button id="startBtn">
+            Get Started
+        </button>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+
+Fitness Tracker helps you maintain a healthy
+lifestyle by monitoring your daily activities.
+
+Track your workouts, calculate BMI,
+monitor water intake and achieve your
+fitness goals easily.
+
+</p>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form  th:action="@{/contact}"  method="post">
+
+<input
+type="text"
+name="name"
+placeholder="Enter Your Name"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Enter Email"
+required>
+
+<textarea
+name="message"
+rows="6"
+placeholder="Enter Your Message">
+</textarea>
+
+<button>
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h3>Fitness Tracker</h3>
+
+<p>
+
+© 2026 All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>

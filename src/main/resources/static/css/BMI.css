@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+
+    background:#11151c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+	overflow-y:auto;
+	padding:20px;
+
+}
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.card{
+
+    width:420px;
+    background:#1b2028;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+
+}
+
+.card i{
+
+    font-size:60px;
+    color:#00d4ff;
+    margin-bottom:20px;
+
+}
+
+.card h1{
+
+    color:#00d4ff;
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#ccc;
+    margin-bottom:25px;
+
+}
+
+input{
+
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#2d333b;
+    color:white;
+    font-size:16px;
+
+}
+
+input::placeholder{
+
+    color:#bbb;
+
+}
+
+button{
+
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+    background:#00d4ff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#00a8cc;
+
+}
+
+.result{
+
+    margin-top:30px;
+
+}
+
+#bmi{
+
+    color:#00d4ff;
+    font-size:45px;
+
+}
+
+#status{
+
+    margin-top:10px;
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+.back{
+
+    margin-top:20px;
+    background:#444;
+
+}
+
+.back:hover{
+
+    background:#666;
+
+}
+
+.result{
+
+    margin-top:30px;
+
+}
+
+.result h2{
+
+    color:#cccccc;
+
+    margin-bottom:10px;
+
+}
+
+#bmi{
+
+    font-size:55px;
+
+    color:#00d4ff;
+
+    margin-bottom:20px;
+
+}
+
+.info-box{
+
+    background:#2d333b;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-top:15px;
+
+    text-align:left;
+
+}
+
+.info-box h3{
+
+    color:#00d4ff;
+
+    margin-bottom:8px;
+
+    font-size:18px;
+
+}
+
+.info-box p{
+
+    color:white;
+
+    font-size:16px;
+
+    line-height:24px;
+
+}
+
+/*=========================
+    Hide Result Initially
+=========================*/
+
+.result{
+
+    display:none;
+
+    margin-top:30px;
+
+}

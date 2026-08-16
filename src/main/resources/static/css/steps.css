@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #11151c;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 450px;
+
+    background: #1b2028;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.card h1 {
+    color: #00cfff;
+
+    margin-bottom: 15px;
+}
+
+.card > p {
+    color: #ddd;
+
+    margin-bottom: 30px;
+}
+
+.step-box {
+    background: #292f38;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+}
+
+.step-box h2 {
+    font-size: 60px;
+
+    color: #00cfff;
+
+    margin-bottom: 5px;
+}
+
+.step-box p {
+    color: white;
+
+    font-size: 18px;
+}
+
+button {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #00cfff;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#stopBtn {
+    background: #555;
+}
+
+#saveBtn {
+    background: #00aee0;
+}
+
+.back-btn {
+    background: #444;
+
+    margin-top: 20px;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Water Tracker</title>
+
+<link rel="stylesheet" th:href="@{/css/water.css}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+<form  th:action="@{/savewater}"  th:object="${userwater}"  method="post">
+
+<i class="fa-solid fa-glass-water-droplet icon"></i>
+
+<h1>Water Tracker</h1>
+
+<p>Daily Goal: <b>8 litres</b></p>
+
+<div class="liter-count">
+
+<h2 id="waterCount">0</h2>
+
+<p>liter</p>
+
+<input type="hidden" th:field="*{waterliter}"  id="waterCounthidden">
+</div>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<p id="progressText">0% Completed</p>
+<input  type="hidden"  th:field="*{percentage}"  id="progressTexthidden">
+
+<div class="buttons">
+
+<button type="button"  id="minusBtn">−</button>
+
+<button type="button"  id="plusBtn">+</button>
+
+</div>
+
+<button type="submit">save Water</button>
+
+<div class="info">
+<input type="hidden"  th:field="*{remainingliter}"  id="remaininghidden">
+<h3>Remaining litre</h3>
+
+<p id="remaining">8 litre</p>
+
+</div>
+
+<div class="info">
+<input  type="hidden"  th:field="*{tips}"  id="tipshidden">  
+<h3>Hydration Tips</h3>
+
+<p id="tips">
+Drink a litre of water to stay hydrated.
+</p>
+
+</div>
+</form>
+<div id="congratsBox" class="congrats">
+
+    🎉 Congratulations! 🎉
+
+    <br><br>
+
+    You have completed your daily water goal.
+
+    <br><br>
+
+    💧 Keep staying healthy and hydrated!
+
+</div>
+
+<a href="dashboard">
+
+<button class="back">
+
+← Back to Dashboard
+
+</button>
+
+</a>
+
+</div>
+</div>
+
+</div>
+
+<script th:src="@{/js/water.js}"></script>
+
+</body>
+
+</html>
